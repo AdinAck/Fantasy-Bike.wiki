@@ -10,3 +10,5 @@ The PCB aspect was required to perform in accordance with the following paramete
 * Serial communication with a microprocessor
 
 The PCB, however, is not the entire BMS. A dedicated microprocessor is the other half of the picture.
+
+For this task, I have selected the Adafruit Grand Central boasting a powerful SAMD51 with plenty of GPIOs to go around. Another reason I chose this board is because of its CircuitPython functionality. I would consider myself an advanced Python user and would find it much easier to program in Python rather than Arduino C++.
